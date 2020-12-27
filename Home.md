@@ -1,5 +1,5 @@
 Welcome to the github-wiki-test wiki!
 
-edited
+edited again
 
 [[some link]]
