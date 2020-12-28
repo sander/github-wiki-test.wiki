@@ -2,7 +2,7 @@ Welcome to the github-wiki-test wiki!
 
 ![cat face](cat-face.png)
 
-edited again
+edited again and again
 
 with [[some link]]
 
