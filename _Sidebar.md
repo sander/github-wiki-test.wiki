@@ -1,3 +1,3 @@
-# Sidebar
-
 Custom sidebar
+
+- [[Home]]

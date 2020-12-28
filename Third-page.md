@@ -1,3 +1,1 @@
-# Third page
-
-Link to [[Second page]].
+Link to [[Second page renamed]].

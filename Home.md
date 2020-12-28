@@ -4,7 +4,7 @@ Welcome to the github-wiki-test wiki!
 
 edited again
 
-[[some link]]
+with [[some link]]
 
 https://github.com/sander/github-wiki-test/issues/1
 
@@ -33,3 +33,9 @@ mojombo#1
 mojombo/github-flavored-markdown#1
 
 @s89
+
+## Backlinks
+* [[Second page renamed]]
+	* Link to [[Home]].
+* [[_Sidebar]]
+	* [[Home]]
