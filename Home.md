@@ -37,3 +37,5 @@ mojombo/github-flavored-markdown#1
 ## Backlinks
 * [[Second page renamed]]
 	* Link to [[Home]] and [[Third page]].
+* [[Third page]]
+	* Link to [[Second page renamed]] and to [[Home]].
