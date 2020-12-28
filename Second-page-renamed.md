@@ -1,4 +1,4 @@
-Link to [[Home]].
+Link to [[Home]] and [[Third page]].
 
 ## Backlinks
 * [[some link]]
