@@ -1,4 +1,4 @@
-Link to [[Second page renamed]].
+Link to [[Second page renamed]] and to [[Home]].
 
 ## Backlinks
 * [[Second page renamed]]
