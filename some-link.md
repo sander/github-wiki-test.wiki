@@ -1,6 +1,6 @@
 # Header
 
-asdf [[Second page renamed]] [[Third page]]
+asdf [[Second page renamed]] [[Third page]] [[Page with ‘quotes’]]
 
 ## Backlinks
 * [[Home]]
