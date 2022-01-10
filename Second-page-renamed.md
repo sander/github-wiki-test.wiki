@@ -6,7 +6,7 @@ comment
 
 -->
 
-Text after comment
+Text after comment and <!-- inline --> comment
 
 ## Backlinks
 * [[Third page]]
