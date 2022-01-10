@@ -1,5 +1,13 @@
 Link to [[Home]] and [[Third page]].
 
+<!--
+
+comment
+
+-->
+
+Text after comment
+
 ## Backlinks
 * [[Third page]]
 	* Link to [[Second page renamed]] and to [[Home]].
