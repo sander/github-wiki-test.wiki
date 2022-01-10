@@ -4,6 +4,6 @@ Link to a [[Page that does not yet exist]].
 
 ## Backlinks
 * [[some link]]
-	* asdf [[Second page renamed]] [[Third page]]
+	* asdf [[Second page renamed]] [[Third page]] [[Page with ‘quotes’]]
 * [[Second page renamed]]
 	* Link to [[Home]] and [[Third page]].
