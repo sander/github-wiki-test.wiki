@@ -4,7 +4,7 @@ Welcome to the github-wiki-test wiki!
 
 edited again and again and again
 
-with [[some link]]
+with [[some link]] [[another link]]
 
 https://github.com/sander/github-wiki-test/issues/1
 
